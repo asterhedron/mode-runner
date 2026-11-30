@@ -8,8 +8,10 @@ Created by ilia domyshev
 Mode Runner requires macOS 14 or later. It manages commands on your own Mac.
 Xcode is not required to use the downloaded app.
 
-The optional starter websites require Node.js 22.12 or later, with no npm
-package installation. Your own projects need their usual tools and dependencies.
+The optional science demos in config.example.yaml require Node.js 22.12+,
+Yarn Classic 1.22.22, and dependency installation in each project under
+~/.mode-runner/DemoApplications. Your own projects need their usual tools
+and dependencies.
 
 Documentation and support:
 https://github.com/domyshev/mode-runner

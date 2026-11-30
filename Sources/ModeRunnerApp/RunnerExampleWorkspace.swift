@@ -1,7 +1,7 @@
 import Foundation
 import ModeRunnerCore
 
-/// Installs optional starter sources on first launch of a downloaded application.
+/// Installs the optional science demo workspace on first launch of a downloaded application.
 /// Files remain outside the signed bundle, and existing workspaces are never replaced.
 struct RunnerExampleWorkspace {
     @discardableResult
@@ -14,15 +14,12 @@ struct RunnerExampleWorkspace {
         let staging = directory.appending(path: ".example-\(UUID().uuidString)")
         try fileManager.createDirectory(at: staging, withIntermediateDirectories: true)
         defer { try? fileManager.removeItem(at: staging) }
-        for name in ["TestApplications", "DemoApplications"] {
-            try fileManager.copyItem(at: source.appending(path: name), to: staging.appending(path: name))
-        }
-        try fileManager.copyItem(at: source.appending(path: "Examples/config.welcome.yaml"),
-                                 to: staging.appending(path: "config.welcome.yaml"))
+        try fileManager.copyItem(at: source.appending(path: "DemoApplications"),
+                                 to: staging.appending(path: "DemoApplications"))
         let science = try String(contentsOf: source.appending(path: "Examples/config.example.yaml"), encoding: .utf8)
             .replacingOccurrences(of: "../DemoApplications/", with: "./DemoApplications/")
         try science.write(to: staging.appending(path: "config.example.yaml"), atomically: true, encoding: .utf8)
-        let names = ["TestApplications", "DemoApplications", "config.welcome.yaml", "config.example.yaml"]
+        let names = ["DemoApplications", "config.example.yaml"]
         var installed: [URL] = []
         do {
             for name in names {

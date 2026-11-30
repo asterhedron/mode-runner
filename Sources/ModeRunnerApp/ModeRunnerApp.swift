@@ -100,7 +100,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
            !UserDefaults.standard.bool(forKey: "hasShownWelcome") {
             let alert = NSAlert()
             alert.messageText = "Welcome to Mode Runner"
-            alert.informativeText = "Find Mode Runner in your Mac's menu bar. Select a project and press Play to start its frontend and mock server together.\n\nThe starter websites need Node.js 22.12 or later, with no npm packages to install. Seeds demonstrate one-off commands. Pin a process tab to combine processes across projects.\n\nAdd your own projects with YAML files in ~/.mode-runner. The Documentation menu explains how."
+            alert.informativeText = "Find Mode Runner in your Mac's menu bar. Select a project and press Play to start its frontend and mock server together.\n\nThe example workspace needs Node.js 22.12+, Yarn Classic 1.22.22, and dependencies installed in each project under ~/.mode-runner/DemoApplications. Select config.example.yaml after setup. Seeds switch demo datasets. Pin a process tab to combine processes across projects.\n\nAdd your own projects with YAML files in ~/.mode-runner. The Documentation menu explains how."
             alert.addButton(withTitle: "Open workspace")
             alert.addButton(withTitle: "Show configuration folder")
             NSApplication.shared.activate(ignoringOtherApps: true)

@@ -31,7 +31,7 @@ install -m 644 Packaging/Info.plist "${CONTENTS}/Info.plist"
 /usr/libexec/PlistBuddy -c "Set :CFBundleVersion ${BUILD_NUMBER}" "${CONTENTS}/Info.plist"
 /usr/libexec/PlistBuddy -c "Add :ModeRunnerReleaseVersion string ${VERSION}" "${CONTENTS}/Info.plist"
 cp -R "${BIN_DIRECTORY}/ModeRunner_ModeRunnerApp.bundle" "${CONTENTS}/Resources/"
-tar --exclude=node_modules --exclude=dist --exclude=.demo-state -cf - DemoApplications TestApplications Examples |
+tar --exclude=node_modules --exclude=dist --exclude=.demo-state -cf - DemoApplications Examples |
     tar -C "${CONTENTS}/Resources/ExampleWorkspace" -xf -
 xcrun swift Scripts/generate-icon.swift "${STAGING_DIRECTORY}/AppIcon.iconset"
 iconutil -c icns "${STAGING_DIRECTORY}/AppIcon.iconset" -o "${CONTENTS}/Resources/AppIcon.icns"

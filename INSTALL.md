@@ -20,16 +20,22 @@ files named `unsigned-preview` are local development artifacts, not public relea
 
 ## First launch
 
-On a fresh installation, Mode Runner copies starter sources and two example
-configurations into `~/.mode-runner/`. It does not start commands or install
-packages automatically, and it preserves existing configurations.
+On a fresh installation, Mode Runner copies `config.example.yaml` and the
+`DemoApplications` sources into `~/.mode-runner/`. It does not start commands or
+install packages automatically, and it preserves existing configurations.
 
-- **config.welcome.yaml**: three small local websites, each with a frontend and mock API. Requires Node.js 22.12+ but no npm dependency installation. Choose a project, press Play, then open the URL from its log. The Seeds menu demonstrates one-off commands by printing their arguments.
-- **config.example.yaml**: richer React science demos with real persisted seed scenarios. These require Yarn Classic 1.22.22 and installation of dependencies in each copied application. See [science demos](DemoApplications/README.md).
+The example contains three React science demos with persisted seed scenarios.
+Install Node.js 22.12+ and Yarn Classic 1.22.22, then install dependencies:
 
-To try the welcome workspace, install Node.js using your usual development setup,
-open Mode Runner, select **config.welcome.yaml**, and press Play. The servers bind
-to loopback on ports 3010/3015, 3020/3025, and 3030/3035.
+```bash
+(cd ~/.mode-runner/DemoApplications/cosmic-archive && yarn install --frozen-lockfile)
+(cd ~/.mode-runner/DemoApplications/mathematical-minds && yarn install --frozen-lockfile)
+(cd ~/.mode-runner/DemoApplications/earth-observatory && yarn install --frozen-lockfile)
+```
+
+Open Mode Runner, select **config.example.yaml**, choose a project, and press Play.
+The frontend and mock API bind to loopback on ports 4010/4015, 4020/4025, and
+4030/4035. See [science demos](DemoApplications/README.md) for the demonstration flow.
 
 Pin a process log tab, then switch projects or modes to build a combination of
 processes. Stop the running sample mode before configuring your own apps to use
@@ -114,5 +120,5 @@ Public signing and notarization are documented in [RELEASING.md](RELEASING.md).
 - **Node or another command is missing:** install the tool and check your login shell setup. Mode Runner does not install project runtimes.
 - **A sample port is occupied:** stop the existing process or edit the sample configuration to use different ports.
 - **No configuration:** inspect `~/.mode-runner/` and reload. An existing workspace is never replaced with examples.
-- **Wrong configuration when developing:** launch with `MODE_RUNNER_CONFIG="$PWD/Examples/config.welcome.yaml"` and a built executable. This explicit setting skips first-launch setup.
+- **Wrong configuration when developing:** launch with `MODE_RUNNER_CONFIG="$PWD/Examples/config.example.yaml"` and a built executable. This explicit setting skips first-launch setup.
 - **A downloaded release fails Gatekeeper validation:** report its version and filename. Public releases should work with normal macOS protections enabled.

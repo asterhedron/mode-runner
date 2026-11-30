@@ -4,13 +4,14 @@ Mode Runner is a macOS 14+ menu bar app for starting local commands, switching b
 
 Click the icon again or click outside the app to dismiss the workspace. Running commands continue while the window is hidden.
 
-## First launch and starter workspace
+## First launch and example workspace
 
-A downloaded app prepares optional examples in `~/.mode-runner/` on a fresh installation.
-Select `config.welcome.yaml`, choose a project, and press Play to start its frontend
-and mock API. These starter websites require Node.js 22.12 or later but no npm
-packages. The Seeds menu demonstrates one-off commands by printing arguments.
-The richer React demos in `config.example.yaml` require separate dependency installation.
+A downloaded app prepares `config.example.yaml` and three React science demos in
+`~/.mode-runner/` on a fresh installation. Install Node.js 22.12+ and Yarn Classic
+1.22.22, then run `yarn install --frozen-lockfile` in each project under
+`~/.mode-runner/DemoApplications/`: `cosmic-archive`, `mathematical-minds`, and
+`earth-observatory`. Select `config.example.yaml`, choose a project, and press Play
+to start its frontend and mock API. The Seeds menu switches persisted demo datasets.
 Nothing starts or installs automatically. Existing configurations are preserved.
 
 ## Configure your workspace
@@ -101,7 +102,7 @@ Existing processes display a detection message instead of captured output: their
 For building, installing, and updating the app, see the project's [installation guide](https://github.com/domyshev/mode-runner/blob/main/INSTALL.md). Source code and configuration examples are on [GitHub](https://github.com/domyshev/mode-runner).
 
 
-The configuration selector to the left of the actions menu lists files `config.yaml` and `config.{name}.yaml` from `~/.mode-runner/`. Hover a filename to see its full path; use its copy button to copy the path. Selection is remembered, and adding or removing files updates the list while the popover is visible. Only projects from the selected file are shown. The downloaded app provides `config.welcome.yaml` and `config.example.yaml` once on a fresh installation. It can be deleted manually. There is no overwrite mechanism: `overwrite` is just an ordinary configuration name. `MODE_RUNNER_CONFIG` can select a custom file when launching from Terminal.
+The configuration selector to the left of the actions menu lists files `config.yaml` and `config.{name}.yaml` from `~/.mode-runner/`. Hover a filename to see its full path; use its copy button to copy the path. Selection is remembered, and adding or removing files updates the list while the popover is visible. Only projects from the selected file are shown. The downloaded app provides `config.example.yaml` once on a fresh installation. It can be deleted manually. There is no overwrite mechanism: `overwrite` is just an ordinary configuration name. `MODE_RUNNER_CONFIG` can select a custom file when launching from Terminal.
 
 Configurations with a top-level integer `sort_order` appear first, ordered by increasing value. Files without this property appear below all explicitly ordered files. Equal priorities sort by filename, with `config.yaml` first within that group. Negative values are supported. The list updates while the popover is visible when editing priorities changes the order.
 

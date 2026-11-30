@@ -10,6 +10,15 @@ tabs to keep useful combinations from different projects running side by side.
 Built primarily for frontend developers, and useful for anyone managing local
 servers, workers, and command-line tools.
 
+## See it in action
+
+Watch the **[Mode Runner presentation](https://github.com/domyshev/mode-runner/releases/download/v0.1.0-beta.2/mode-runner-presentation.mov)**
+for installation and a walkthrough of project tabs, process controls, and logs.
+
+[![Watch the Mode Runner presentation](docs/images/workspace-running.png)](https://github.com/domyshev/mode-runner/releases/download/v0.1.0-beta.2/mode-runner-presentation.mov)
+
+Click the preview to download and watch the full video (2 min 38 sec, MOV, 131 MB).
+
 [Releases](https://github.com/domyshev/mode-runner/releases) ·
 [Installation](INSTALL.md) · [User guide](Sources/ModeRunnerApp/Resources/Usage.md) ·
 [Report an issue](https://github.com/domyshev/mode-runner/issues)
@@ -17,12 +26,7 @@ servers, workers, and command-line tools.
 The first signed and notarized beta is available as a prerelease on GitHub:
 [Mode Runner 0.1.0-beta.2](https://github.com/domyshev/mode-runner/releases/tag/v0.1.0-beta.2).
 
-## Screenshots
-
-The example workspace runs a React frontend and mock API together, with
-individual process controls, a local URL, and live logs in the menu bar.
-
-<img src="docs/images/workspace-running.png" alt="Mode Runner running a React frontend and mock API with process controls, a local URL, and live logs" width="900">
+## Actions menu
 
 The actions menu provides configuration reload, settings, About, documentation,
 and controls to quit or restart the app.
@@ -51,16 +55,13 @@ Download `ModeRunner-0.1.0-beta.2.dmg` from the [beta release](https://github.co
 open it, drag **Mode Runner** into **Applications**, and open it. Look for its terminal icon in the menu bar;
 there is no Dock window. Xcode is needed only to build from source.
 
-On first launch, the downloaded app prepares an optional starter workspace under
-`~/.mode-runner/`. Select **config.welcome.yaml**, choose a project, and press Play
-to launch its frontend and mock API. These starter websites need **Node.js 22.12+**,
-with no npm packages to install. The Seeds menu demonstrates one-off commands;
-these starter seed commands print arguments rather than changing data.
-
-For a richer demonstration, the included **config.example.yaml** offers three
-React science apps with persisted seed datasets. See [science demos](DemoApplications/README.md)
-for their separate dependency installation. Projects and dependencies are never
-started or installed automatically.
+On first launch, the downloaded app prepares **config.example.yaml** and three
+React science demos under `~/.mode-runner/`. They require **Node.js 22.12+** and
+**Yarn Classic 1.22.22**. Install dependencies separately in each copied application
+with `yarn install --frozen-lockfile`; see [science demos](DemoApplications/README.md).
+Then select **config.example.yaml**, choose a project, and press Play to launch its
+frontend and mock API. The Seeds menu switches between persisted demo datasets.
+Projects and dependencies are never started or installed automatically.
 
 To build locally with full Xcode installed:
 

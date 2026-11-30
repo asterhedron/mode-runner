@@ -4,7 +4,7 @@ tabs:
     buttons:
       - id: scripts
         title: Scripts
-        cwd: ../TestApplications/application-1
+        cwd: ../DemoApplications/cosmic-archive
         runner: [yarn, run]
         margin_right: 16
         source:
@@ -12,8 +12,8 @@ tabs:
           path: package.json
       - id: seeds
         title: Seeds
-        cwd: ../TestApplications
-        runner: [node, seed-demo.mjs]
+        cwd: ../DemoApplications/cosmic-archive
+        runner: [yarn, seed]
         source:
           type: json_file
           path: seeds.json

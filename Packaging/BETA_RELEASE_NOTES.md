@@ -12,9 +12,11 @@ See the release's validation notes for the specific macOS versions tested.
 
 ## Try it
 
-The first launch prepares optional starter websites. Select config.welcome.yaml,
-choose a project, and press Play to start its frontend and mock API together.
-The starter websites need Node.js 22.12+ with no npm dependencies to install.
+The first launch prepares config.example.yaml and three React science demos in
+~/.mode-runner/. Install Node.js 22.12+ and Yarn Classic 1.22.22, then run
+`yarn install --frozen-lockfile` in each project under
+`~/.mode-runner/DemoApplications/`. Select config.example.yaml, choose a project,
+and press Play to start its frontend and mock API together.
 
 Use Seeds for a one-off command, restart an individual process, then pin a process
 tab and switch projects to combine processes from different applications.
@@ -29,7 +31,6 @@ tab and switch projects to combine processes from different applications.
 
 - Configuration is edited in YAML; there is no visual project editor yet.
 - Updates are downloaded and installed manually.
-- Starter seed commands print arguments; the optional React demos provide persisted datasets.
 - Existing processes can be detected, but their earlier logs cannot be recovered.
 
 Report problems with the app version, macOS version, architecture, and a minimal

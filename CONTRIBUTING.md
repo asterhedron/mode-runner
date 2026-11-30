@@ -17,11 +17,11 @@ Swift tests sequentially because AppKit uses shared application state, and check
 the science demo mock servers and seeds. Pass Swift build options such as
 `--scratch-path /tmp/mode-runner-build` when needed.
 
-To run the starter configuration from the repository:
+To run the science demo configuration from the repository after installing its dependencies:
 
 ```bash
 DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer \
-MODE_RUNNER_CONFIG="$PWD/Examples/config.welcome.yaml" swift run ModeRunner
+MODE_RUNNER_CONFIG="$PWD/Examples/config.example.yaml" swift run ModeRunner
 ```
 
 The three React demos are independent Yarn projects. Run `yarn install --frozen-lockfile`
