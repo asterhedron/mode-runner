@@ -301,7 +301,8 @@ Try the bundled menus with:
 MODE_RUNNER_CONFIG="$PWD/Examples/dropdowns.yaml" swift run ModeRunner
 ```
 
-The demo seed runner only prints arguments; it does not modify data. Completed
+The demo seed menu persists the selected dataset in the project's `.demo-state/`
+directory. Refresh the browser to see the updated mock data. Completed
 history is limited to 20 unselected runs per project tab (plus a selected log).
 Each log retains at most 5 MB, and a 100 MB shared budget trims older output when
 necessary. Reload keeps running processes and their logs internally, but the project list
