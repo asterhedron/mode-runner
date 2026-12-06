@@ -12,12 +12,12 @@ servers, workers, and command-line tools.
 
 ## See it in action
 
-Watch the **[Mode Runner presentation](https://github.com/domyshev/mode-runner/releases/download/v0.1.0-beta.2/mode-runner-presentation.mov)**
+Watch the **[Mode Runner presentation on YouTube](https://youtu.be/Lt9g_B4taYs)**
 for installation and a walkthrough of project tabs, process controls, and logs.
 
-[![Watch the Mode Runner presentation](docs/images/workspace-running.png)](https://github.com/domyshev/mode-runner/releases/download/v0.1.0-beta.2/mode-runner-presentation.mov)
+[![Watch the Mode Runner presentation on YouTube](docs/images/workspace-running.png)](https://youtu.be/Lt9g_B4taYs)
 
-Click the preview to download and watch the full video (2 min 38 sec, MOV, 131 MB).
+Click the preview to watch the full video on YouTube (2 min 38 sec).
 
 [Releases](https://github.com/domyshev/mode-runner/releases) ·
 [Installation](INSTALL.md) · [User guide](Sources/ModeRunnerApp/Resources/Usage.md) ·
